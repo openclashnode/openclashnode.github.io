@@ -214,36 +214,6 @@
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Hiddify Next 用户流量配额如何设置？</h5></div>
-    <div class="panel-body">
-        管理员可为每个用户设置带宽和流量上限，超出限制可自动降速或阻止访问，保证服务器资源合理分配，避免单用户占用过多带宽，提高整体网络公平性和使用效率。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Hysteria2 在丢包环境下如何配置更稳？</h5></div>
-    <div class="panel-body">
-        可调整 Hysteria2 的拥塞控制与重传参数，启用 FEC（前向纠错）并合理设置 MTU 与窗口大小以适应链路特性。还可尝试切换 QUIC 参数或更换中转以减少丢包影响。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash for Android 如何导入订阅并自动更新？</h5></div>
-    <div class="panel-body">
-        在 Clash for Android 的配置界面中选择“配置文件”→“新建配置”，粘贴订阅链接即可。启用自动更新功能后，软件会定期检查订阅源是否有新节点，并在后台自动替换旧配置，保持节点最新状态。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess 与 Shadowsocks 哪个更安全？</h5></div>
-    <div class="panel-body">
-        VMess 使用动态认证机制，防止重放攻击，而 Shadowsocks 依赖静态密钥。总体来说，VMess 的安全性更强，尤其在应对 DPI 检测和中间人攻击时表现更优。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 的 Rule Provider 自动更新规则如何操作？</h5></div>
-    <div class="panel-body">
-        Rule Provider 可以通过远程 URL 自动下载规则和节点，定期更新无需手动操作。结合策略组使用，可保持节点和分流规则最新，提高访问速度和网络可用性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 如何结合手动节点选择优化访问？</h5></div>
-    <div class="panel-body">
-        用户可根据网络延迟和用途手动切换节点，选择最优节点处理不同流量。虽然不支持自动更新，但在节点不稳定或特定需求下可以灵活调整，提高访问效率。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>WinXray 的本地 PAC 模式与全局模式有什么区别？</h5></div>
     <div class="panel-body">
         PAC 模式通过规则文件自动判定哪些域名走代理，能兼顾速度与便利；全局模式则所有流量都通过代理，适合调试或访问被完全屏蔽的网络。两者可在界面一键切换，根据需求灵活选择。<hr />    </div>
@@ -259,9 +229,39 @@
         Quantumult X 目前官方未原生支持 VLESS，但通过手动修改配置或第三方脚本可实现兼容。若主要使用 VLESS 协议，可考虑使用 Sing-box 或 Shadowrocket 作为替代。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Hiddify Next 用户流量配额如何设置？</h5></div>
+    <div class="panel-body">
+        管理员可为每个用户设置带宽和流量上限，超出限制可自动降速或阻止访问，保证服务器资源合理分配，避免单用户占用过多带宽，提高整体网络公平性和使用效率。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Clash for Android 如何导入订阅并自动更新？</h5></div>
+    <div class="panel-body">
+        在 Clash for Android 的配置界面中选择“配置文件”→“新建配置”，粘贴订阅链接即可。启用自动更新功能后，软件会定期检查订阅源是否有新节点，并在后台自动替换旧配置，保持节点最新状态。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Hysteria2 在丢包环境下如何配置更稳？</h5></div>
+    <div class="panel-body">
+        可调整 Hysteria2 的拥塞控制与重传参数，启用 FEC（前向纠错）并合理设置 MTU 与窗口大小以适应链路特性。还可尝试切换 QUIC 参数或更换中转以减少丢包影响。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Mihomo 的日志功能如何调试连接问题？</h5></div>
     <div class="panel-body">
-        Mihomo 日志可显示节点连接、请求延迟和错误信息。通过分析日志，可以判断节点是否不可达、TLS 握手失败或规则匹配异常，从而快速定位问题并解决。    </div>
+        Mihomo 日志可显示节点连接、请求延迟和错误信息。通过分析日志，可以判断节点是否不可达、TLS 握手失败或规则匹配异常，从而快速定位问题并解决。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VMess 与 Shadowsocks 哪个更安全？</h5></div>
+    <div class="panel-body">
+        VMess 使用动态认证机制，防止重放攻击，而 Shadowsocks 依赖静态密钥。总体来说，VMess 的安全性更强，尤其在应对 DPI 检测和中间人攻击时表现更优。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Clash 的 Rule Provider 自动更新规则如何操作？</h5></div>
+    <div class="panel-body">
+        Rule Provider 可以通过远程 URL 自动下载规则和节点，定期更新无需手动操作。结合策略组使用，可保持节点和分流规则最新，提高访问速度和网络可用性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Potatso Lite 如何结合手动节点选择优化访问？</h5></div>
+    <div class="panel-body">
+        用户可根据网络延迟和用途手动切换节点，选择最优节点处理不同流量。虽然不支持自动更新，但在节点不稳定或特定需求下可以灵活调整，提高访问效率。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -309,16 +309,16 @@
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-11-4-node-share.htm" title="11月4日→18.9M/S|2025年最新免费节点Open Clash Node订阅链接地址">11月4日→18.9M/S|2025年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-19.htm" title="11月19日→19.6M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月19日→19.6M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-18-node-share.htm" title="11月18日→19.7M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月18日→19.7M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-8-free-subscribe-node.htm" title="11月8日→22.4M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月8日→22.4M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-7.htm" title="11月7日→21.2M/S|2025年最新免费节点Open Clash Node订阅链接地址">11月7日→21.2M/S|2025年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-9.htm" title="11月9日→19.9M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月9日→19.9M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-12-3.htm" title="12月3日→19M/S|2026年最新免费节点Open Clash Node订阅链接地址">12月3日→19M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-13.htm" title="11月13日→20.9M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月13日→20.9M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-12-free-subscribe-node.htm" title="11月12日→20.8M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月12日→20.8M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-22-free-subscribe-node.htm" title="11月22日→20.9M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月22日→20.9M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-10-free-subscribe-node.htm" title="10月10日→21M/S|2025年最新免费节点Open Clash Node订阅链接地址">10月10日→21M/S|2025年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-17.htm" title="11月17日→22.5M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月17日→22.5M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-29.htm" title="11月29日→18.6M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月29日→18.6M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-22-free-subscribe-node.htm" title="10月22日→18.8M/S|2025年最新免费节点Open Clash Node订阅链接地址">10月22日→18.8M/S|2025年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-21.htm" title="11月21日→18.5M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月21日→18.5M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-30-free-node-subscribe.htm" title="10月30日→21.1M/S|2025年最新免费节点Open Clash Node订阅链接地址">10月30日→21.1M/S|2025年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-10-node-share.htm" title="11月10日→22M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月10日→22M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-14-free-node-subscribe.htm" title="11月14日→21.6M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月14日→21.6M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-28-free-node-subscribe.htm" title="11月28日→22.3M/S|2026年最新免费节点Open Clash Node订阅链接地址">11月28日→22.3M/S|2026年最新免费节点Open Clash Node订阅链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -330,10 +330,10 @@
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">7</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
+                <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                     </ul>
     </div>
