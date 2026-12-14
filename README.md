@@ -1,4 +1,4 @@
-# 12月7日→20.1M/S|2026年最新免费节点Open Clash Node订阅链接地址  更新时间 2026-12-07 10:48:44
+# 12月14日→21.2M/S|2026年最新免费节点Open Clash Node订阅链接地址  更新时间 2026-12-14 10:55:00
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://openclashnode.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://openclashnode.github.io/uploads/2026/12/0-20261207.yaml
-- https://openclashnode.github.io/uploads/2026/12/1-20261207.yaml
-- https://openclashnode.github.io/uploads/2026/12/2-20261207.yaml
-- https://openclashnode.github.io/uploads/2026/12/3-20261207.yaml
-- https://openclashnode.github.io/uploads/2026/12/4-20261207.yaml
+- https://openclashnode.github.io/uploads/2026/12/0-20261214.yaml
+- https://openclashnode.github.io/uploads/2026/12/1-20261214.yaml
+- https://openclashnode.github.io/uploads/2026/12/2-20261214.yaml
+- https://openclashnode.github.io/uploads/2026/12/3-20261214.yaml
+- https://openclashnode.github.io/uploads/2026/12/4-20261214.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://openclashnode.github.io/uploads/2026/12/0-20261207.txt
-- https://openclashnode.github.io/uploads/2026/12/1-20261207.txt
-- https://openclashnode.github.io/uploads/2026/12/2-20261207.txt
-- https://openclashnode.github.io/uploads/2026/12/3-20261207.txt
-- https://openclashnode.github.io/uploads/2026/12/4-20261207.txt
+- https://openclashnode.github.io/uploads/2026/12/0-20261214.txt
+- https://openclashnode.github.io/uploads/2026/12/1-20261214.txt
+- https://openclashnode.github.io/uploads/2026/12/2-20261214.txt
+- https://openclashnode.github.io/uploads/2026/12/3-20261214.txt
+- https://openclashnode.github.io/uploads/2026/12/4-20261214.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://openclashnode.github.io/uploads/2026/12/20261207.json
+- https://openclashnode.github.io/uploads/2026/12/20261214.json
 
 ## 更多Clash节点订阅 ：
 
